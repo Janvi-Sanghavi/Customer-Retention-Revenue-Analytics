@@ -1,0 +1,7 @@
+Step,Rows Before,Rows Removed,Reason
+Duplicates,1067371,34335,Exact duplicate rows
+Missing CustomerID,1033036,235151,Cannot be linked to a customer
+Cancellations,797885,18390,Invoices starting with C (saved separately)
+Cancelled originals,797885,31573,"Sales later cancelled in full (same customer, product, quantity)"
+Invalid Quantity/Price,766312,63,Zero or negative values
+Non-product codes,766249,2294,"Postage, fees, manual adjustments"
